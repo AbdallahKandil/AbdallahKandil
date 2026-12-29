@@ -26,7 +26,7 @@ now building machine learning and GeoAI projects.
 
 ## 🛠️ Technical Skills
 - **Programming:** Python, Pandas, GeoPandas, ArcPy
-- **AI:** Scikit-learn, Machine Learning, Deep Learning, GeoAI
+- **AI:** Scikit-learn, Machine Learning, Deep Learning, GeoAI, Chatbot Development
 - **GIS:** ArcGIS Pro, ArcGIS Online, QGIS, Enterprise Geodatabase (SDE)
 - **Tools:** Git, GitHub, Jupyter Notebook
 
